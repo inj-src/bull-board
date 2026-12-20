@@ -747,7 +747,7 @@ __metadata:
     "@hono/node-server": "npm:^2.1.13"
     bullmq: "npm:^5.81.6"
     ejs: "npm:^6.0.1"
-    hono: "npm:^4.13.27"
+    hono: "npm:^5.0.3"
     jest: "npm:^30.5.2"
     ts-jest: "npm:^29.4.15"
   peerDependencies:
@@ -11582,10 +11582,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.13.27":
-  version: 4.13.27
-  resolution: "hono@npm:4.13.27"
-  checksum: 10c0/280b7ad701362840608c1fc0a705d36d1a73c844dfc429ffed133780ea8e5dc98db77cce004ba8ec11c491d0d490183aae67c574b9234cefebc77fffbe02de25
+"hono@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "hono@npm:5.0.3"
+  checksum: 10c0/cd2d8c4ad7d45f4c7ad3f821c5d12b1331e6e365ca56ba427273106429ca2b0c9c232412d9686f96e7acd463b452e046d981d8e8224bd8c3f69db68528ec8caa
   languageName: node
   linkType: hard
 
